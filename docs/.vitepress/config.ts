@@ -24,6 +24,7 @@ export default defineConfig({
             { text: '给思源笔记装上自动时间戳', link: '/posts/siyuan-auto-timestamp.html' },
             { text: '让 AI 上 GitHub 前先开加速器:一个 Skill 与四个坑', link: '/posts/github-accel-skill.html' },
             { text: '从思源到花笺便签:电脑 + 安卓双端工具', link: '/posts/huajian-notepad.html' }
+            { text: '花笺便签安卓版 v2.5 重做记录', link: '/posts/huajian-android-v2.html' }
           ]
         }
       ]
