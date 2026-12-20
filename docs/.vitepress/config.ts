@@ -22,7 +22,8 @@ export default defineConfig({
             { text: '我是怎么搭建这个博客的', link: '/posts/build-this-blog.html' },
             { text: '从 30.7% 到全自动对弈:象棋 AI 的 72 天', link: '/posts/chess-ai-evolution.html' },
             { text: '给思源笔记装上自动时间戳', link: '/posts/siyuan-auto-timestamp.html' },
-            { text: '让 AI 上 GitHub 前先开加速器:一个 Skill 与四个坑', link: '/posts/github-accel-skill.html' }
+            { text: '让 AI 上 GitHub 前先开加速器:一个 Skill 与四个坑', link: '/posts/github-accel-skill.html' },
+            { text: '从思源到花笺便签:电脑 + 安卓双端工具', link: '/posts/huajian-notepad.html' }
           ]
         }
       ]
